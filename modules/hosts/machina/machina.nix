@@ -92,6 +92,7 @@ in
             hm.hyprland
             hm.bash
             hm.claude
+            hm.opencode
             hm.zen-browser
             hm.chrome
             hm.awww
