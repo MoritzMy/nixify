@@ -93,6 +93,7 @@ in
             hm.bash
             hm.claude
             hm.zen-browser
+            hm.chrome
             hm.awww
             hm.helix
             hm.fastfetch
@@ -109,6 +110,7 @@ in
             hm.audio
             hm.clipboard
             hm.minecraft
+            hm.artcraft
             hm.discord
             hm.programming
             hm.yazi

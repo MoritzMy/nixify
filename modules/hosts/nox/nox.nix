@@ -99,6 +99,7 @@ in
             hm.audio
             hm.clipboard
             hm.minecraft
+            hm.artcraft
             hm.discord
             hm.yazi
             hm.programming
